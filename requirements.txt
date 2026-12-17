@@ -1,0 +1,2 @@
+requests>=2.32
+prettytable>=3.12
